@@ -1,12 +1,11 @@
 ---
-title: "Welcome To My Blog"
-author: "Tristan O'Malley"
+title: "Welcome to my blog"
+description: "I have a blog now, you're currently on it"
 date: "2026-12-09"
-categories: [news]
 ---
 
-This is the first post in a Quarto blog. Welcome!
+Hello! I have a blog now, you're currently on it. I don't have any plan whatsoever on what I'm going to post here, but it will include everything that piques my interest. 
 
-![](thumbnail.jpg)
+You can expect to see everything from music to cooking, from data analysis to knitting. I am also quite into simulation games (OMSI, ETS2, Train Sim World) so their may be some content around that as well.
 
-Since this post doesn't specify an explicit `image`, the first image in the post will be used in the listing page of posts.
+Hope you enjoy!
