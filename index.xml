@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>Dan Walters</title>
-<link>https://your-website-url.example.com/</link>
-<atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
+<link>https://dwalters.co.uk/</link>
+<atom:link href="https://dwalters.co.uk/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Sat, 12 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Post With Code</title>
   <dc:creator>Harlow Malloc</dc:creator>
-  <link>https://your-website-url.example.com/posts/post-with-code/</link>
+  <link>https://dwalters.co.uk/posts/post-with-code/</link>
   <description><![CDATA[ 
 
 
@@ -29,29 +29,27 @@
   <category>news</category>
   <category>code</category>
   <category>analysis</category>
-  <guid>https://your-website-url.example.com/posts/post-with-code/</guid>
+  <guid>https://dwalters.co.uk/posts/post-with-code/</guid>
   <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://your-website-url.example.com/posts/post-with-code/image.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
+  <media:content url="https://dwalters.co.uk/posts/post-with-code/image.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
-  <title>Welcome To My Blog</title>
-  <dc:creator>Tristan O&#39;Malley</dc:creator>
-  <link>https://your-website-url.example.com/posts/welcome/</link>
+  <title>Welcome to my blog</title>
+  <link>https://dwalters.co.uk/posts/welcome/</link>
   <description><![CDATA[ 
 
 
 
 
 
-<p>This is the first post in a Quarto blog. Welcome!</p>
-<p><img src="https://your-website-url.example.com/posts/welcome/thumbnail.jpg" class="img-fluid"></p>
-<p>Since this post doesn’t specify an explicit <code>image</code>, the first image in the post will be used in the listing page of posts.</p>
+<p>Hello! I have a blog now, you’re currently on it. I don’t have any plan whatsoever on what I’m going to post here, but it will include everything that piques my interest.</p>
+<p>You can expect to see everything from music to cooking, from data analysis to knitting. I am also quite into simulation games (OMSI, ETS2, Train Sim World) so their may be some content around that as well.</p>
+<p>Hope you enjoy!</p>
 
 
 
  ]]></description>
-  <category>news</category>
-  <guid>https://your-website-url.example.com/posts/welcome/</guid>
+  <guid>https://dwalters.co.uk/posts/welcome/</guid>
   <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
